@@ -1,6 +1,6 @@
 pkgbase = keqdroid-bin
 	pkgdesc = Material 3 proxy and VPN client supporting Sing-box, Xray and Mihomo
-	pkgver = 0.40.3
+	pkgver = 0.41.0
 	pkgrel = 1
 	url = https://github.com/Lemonochka/keqdroid
 	arch = x86_64
@@ -24,6 +24,6 @@ pkgbase = keqdroid-bin
 	provides = keqdroid
 	conflicts = keqdroid
 	source = keqdroid-bin-0.25.1.deb::https://github.com/Lemonochka/keqdroid/releases/download/v0.25.1/keqdroid_0.25.1_amd64.deb
-	sha256sums = 403e63afe6561c92ee0707e7099843d22e08d790d74ba4a4a6f96d92a9f32909
+	sha256sums = b5cfee36d2fd6d0bc44418c732e7b8e123591aec98017a0e1aa4a55efc21cbfd
 
 pkgname = keqdroid-bin
