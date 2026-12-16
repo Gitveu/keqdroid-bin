@@ -1,6 +1,6 @@
 # Maintainer: Cybertveu cybertveu@gmail.com
 pkgname=keqdroid-bin
-pkgver=0.43.1
+pkgver=0.44.1
 pkgrel=1
 pkgdesc="Material 3 proxy and VPN client supporting Sing-box, Xray and Mihomo"
 arch=('x86_64')
@@ -29,7 +29,7 @@ optdepends=(
 provides=("${pkgname%-bin}")
 conflicts=("${pkgname%-bin}")
 source=("${pkgname}-${pkgver}.deb::https://github.com/Lemonochka/keqdroid/releases/download/v${pkgver}/keqdroid_${pkgver}_amd64.deb")
-sha256sums=('ab18ecb81146ade2c11987787443415bb80e7f279db36e7fd1c08cd6f13427fd')
+sha256sums=('52101cb5139f8831e496b012f9819cdd5c63a4dbea7331107d157a33b462929c')
 
 package() {
     ar x "${srcdir}/${pkgname}-${pkgver}.deb"
